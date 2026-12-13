@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://xiujun-shi.github.io/buddhist-works/sitemap.xml
